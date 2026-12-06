@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuantile | Trading education: strategy, mindset &amp; live sessions</title>
+<meta name="description" content="Kuantile teaches trading without the hype: strategy breakdowns, trader mindset and live streaming. Education only.">
+<meta property="og:title" content="Kuantile"><meta property="og:description" content="Trading education: strategy, mindset and live sessions.">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1220;--card:#111A2E;--line:#1E293B;--text:#F8FAFC;--mut:#94A3B8;--gold:#C9A96E;--g:#34D399;--y:#FBBF24;--r:#F87171}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:"Space Grotesk",sans-serif;margin:0}
+a{color:inherit;text-decoration:none}.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;list-style:none;padding:0;margin:0}.list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:16px}.list b{font-family:"Space Grotesk";margin-right:4px}</style><style>.alt{background:var(--card);border-block:1px solid var(--line)}
+.lv{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;margin-bottom:14px;padding:4px 22px}
+.lv summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 0;font:600 20px "Space Grotesk",sans-serif;color:var(--c)}
+.lv summary::-webkit-details-marker{display:none}.lv summary em{font:400 14px Inter;color:var(--mut);font-style:normal}
+.les{margin:0 0 18px;padding-left:26px;color:#CBD5E1;font-size:16px}.les li{padding:5px 0}.les.two{columns:2;column-gap:40px}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}.m{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:22px}
+.m h3{font-size:19px;color:var(--gold);margin-bottom:8px}.m p{margin:0 0 12px;color:var(--mut);font-size:15.5px}
+.m code{display:block;background:#0f1a30;border-radius:8px;padding:12px 14px;font:500 14px/1.7 "JetBrains Mono",ui-monospace,monospace;color:#E2E8F0}
+.note{color:var(--mut);font-size:14px;margin-top:22px}@media(max-width:640px){.les.two{columns:1}}</style><style>.pill{display:inline-flex;align-items:center;gap:10px;color:var(--r);font-weight:600;margin-bottom:14px}.dot{width:12px;height:12px;border-radius:50%;background:var(--r);animation:p 1.6s infinite}@keyframes p{50%{opacity:.25}}
+#follow{text-align:center}.soc{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px;text-align:center}footer p{max-width:760px;margin:8px auto}</style><style>.lh{font-size:22px;color:var(--c);margin:46px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}.lh:first-of-type{margin-top:10px}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.tb{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:14px;padding:22px;position:relative}
+.tb .n{position:absolute;top:16px;right:18px;font:700 15px "Space Grotesk";color:var(--c);opacity:.8}
+.tb h3{font-size:19px;margin:4px 40px 12px 0}.tb p{margin:0 0 10px;color:#CBD5E1;font-size:15px;line-height:1.55}
+.tb p b{display:block;font:600 11px Inter;letter-spacing:1.4px;text-transform:uppercase;color:var(--c);margin-bottom:2px}
+.tb .wo b{color:var(--r)}.tb.s p{color:var(--mut)}
+#live{border-top:0}</style><style>.tb{cursor:pointer;transition:transform .15s,border-color .15s}.tb:hover,.tb:focus-visible{transform:translateY(-3px);border-color:var(--c);outline:none}
+.tb::after{content:"Open →";display:block;margin-top:12px;font:600 13px Inter;color:var(--c)}
+#tm{position:fixed;inset:0;z-index:50;display:none;background:rgba(5,9,18,.82);backdrop-filter:blur(6px);overflow-y:auto;padding:30px 16px}
+#tm.on{display:block}.tp{max-width:780px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:18px;padding:34px 34px 28px;position:relative}
+.tp .x{position:absolute;top:14px;right:16px;background:none;border:0;color:var(--mut);font-size:30px;cursor:pointer;line-height:1}.tp .x:hover{color:var(--text)}
+.tp .lv2{font:600 13px Inter;letter-spacing:1.5px;color:var(--c);text-transform:uppercase}.tp h2{font-size:clamp(26px,4vw,36px);margin:6px 0 20px}
+.tp .sum{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:24px}
+.tp .sum p{margin:0 0 10px;font-size:16px;color:#CBD5E1}.tp .sum p:last-child{margin:0}
+.tp .sum b{display:block;font:600 11px Inter;letter-spacing:1.4px;text-transform:uppercase;color:var(--c)}.tp .sum .wo b{color:var(--r)}
+.tp .main h4{font-size:20px;margin:22px 0 8px}.tp .main p,.tp .main li{color:#E2E8F0;font-size:17px}.tp .main img{max-width:100%;border-radius:10px}
+.tp .main iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}.tp .empty{border:2px dashed var(--line);border-radius:12px;padding:26px;text-align:center;color:var(--mut)}
+.tp .nav{display:flex;justify-content:space-between;gap:12px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.tp .nav button{background:none;border:1px solid var(--line);color:var(--text);border-radius:30px;padding:10px 18px;font:500 15px Inter;cursor:pointer}.tp .nav button:hover{border-color:var(--c)}.tp .nav button:disabled{opacity:.3;cursor:default}
+body.lock{overflow:hidden}</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:700;letter-spacing:6px;font-size:18px;display:flex;align-items:center;gap:12px}.brand img{height:30px}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;color:var(--mut)}nav a:hover{color:var(--text)}
+@media(max-width:640px){nav ul{display:none}}
+</style>
+<nav><div class="wrap"><a class="brand" href="#top"><img alt="" src="data:image/png;base64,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">KUANTILE</a>
+<ul><li><a href="#live">Live</a></li><li><a href="#curriculum">Lessons</a></li><li><a href="#math">Maths</a></li><li><a href="#mind">Mindset</a></li><li><a href="#follow">Follow</a></li></ul></div></nav>
+<style>
+.hero{padding:110px 0 90px;text-align:center;background:linear-gradient(rgba(11,18,32,.82),var(--bg)),repeating-conic-gradient(#121b2f 0 25%,#0B1220 0 50%) 0 0/120px 120px}
+.hero img{width:150px;margin-bottom:18px}
+.hero h1{font-size:clamp(44px,8vw,92px);letter-spacing:12px;line-height:1.05}
+.hero p{max-width:620px;margin:22px auto 0;color:#CBD5E1;font-size:20px}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{padding:14px 26px;border-radius:40px;font-weight:600;border:2px solid var(--gold);transition:.2s}
+.btn.p{background:var(--gold);color:#0B1220}.btn:hover{transform:translateY(-2px)}
+</style>
+<header class="hero" id="top"><div class="wrap"><img alt="Kuantile K+ logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEOCAIAAAC8e70fAAAhUUlEQVR42u2dd2AVVd6/T5lyb3onoSO9SUcEQRawgIIFFMUVQRGRLkgNBIRAlCKLAqJYfsq6y4rYBRQsgAgovfdiBARCSCHJvTNzznn/iK9b9PfuTSGTcD+P/Akxd+48M+d7vuXQ0JiaBADgHgyXAABICAAkBABAQgAgIQAAEgIACQEAkBAASAgAKFs0XAJw/aGUUoH9TUoopZAQgFLUjxAhZIhH0zUeyF/3W8JnCY0zSAhA6UAJ6da26iN31k2KC/m/34aUEiHJqbPZb316ZPfRDBdfiJAQXD84QtWqHD6yb9NKMSG2IwNRtm3jSlHh5tPPb8r32W55iI0ZcP0ghKxVOSIm0mPZQir13/9I5bdl5fjQ6olhQiqC3VEASh4QmjrjjKqi7eIQ02BIUQBQah4WazeVQEIACJL1AABICAAkBABAQgAgIQAAEgIACQEAkBAASAgAgIQAQEIAACQEABICACAhAJAQAAAJAYCEAABICAAkBABAQgAIzqIAgJTusFAlpCrunLR//1G2cIQsxj+0HWnZQpbO6FGqccoYhYSgYmA5skZiWJWEUM5oyecOWo6sXyNKFu0HKUZJs7qxoV6ds5JO4KaUOEKdPJtz6UpB4Odb0NCYmrgVgCtIqW5vV23wfQ2jw01SKiPoFaGMsKL/KClLbfKoUuR8Rt7CFXt/2H9R0xjehKAcG6hUqFcbeHf9Kglhtl2KM+hVMXzinBJSOgdRUELq1Yh66Pa6e49n2rYI5HwLSAiIS0cIkvgob2yUx7KlcncC9q8TuEvnd1CEWLaoEh8aFWZcuFzAOXZHQTkeWK9rTF2nH61IL1ZICABBnhAASAgAgIQAQEIAACQEABICACAhAJAQAAAJAYCEAJQFlBan46FieEVp4J8MBdzAJQMZuXjFdzXfjo/RhCjFJoriFGKX7qNA4+xSti833wnwx3LDG4UbArjxGqR5PtuyZbO6sYwxpZRSpBT+EFoMo5QipfYLKJqVa72yav+x9GweWF8vmnoBcbeBqGZSePWkcM5oyd+GtiNbNYjv0/WGwF+tlBBHqOVrjpw6m8t4iTvrCbFtefzn7HMZ+YH36WM5CtyMCQmhJ8/mHv85p1R+oGUJU+MPdqstAl+TUiqV/PHgxR2HM3ReOlskjFGOGTOgAsE55aXU1S6k4sV6m2mcGRrTOMPuKAAEKQoAACQEABICACAhAJAQAAAJAYCEAABICAAkBABAQgAgIQAAEgIACQEAkBAASAgAgIQAQEIAACQEABICACAhAJAQAFBaBDTyUAgplaTkOp66x2mZH4ogpRSyIlxVSjXOK8pXKZUqxixwKVV5l7B6taS4mCgp5fUq4Zn0c9k5V8vSQ6VU5cSESgmx5fyqUkp9fv/xk+kV4tvXGDt1Nicz2xcX7bWdgH5hQ2PnLuWlX8hjjJZTCZVShJARgx/q/3Avv98i1+OJCEKIp8ekfrZ2o2HoZWQgIUKIx/r1HDdiQIHPr5SShSchlJtrQimhhBJCdI0fOXmme+9heXkFLt6mgd7NGj32c87SDw727VY7Mtz8r/O/pVIXLxcs+/jQlRw/57RcvwnDQ0MiYqOJ368IUUopqaRSwhFSyfJz6wR4d3HOOGO08D9KCKWOEGWm37/it+zcq3kFfstj6OHhYR7TsG3bEUJJRagLV4YxyhnjnNuOk5/vc4QQQliWnZ/nq0DfMmf0002nv9/7S5hXD+RpmH3Vn5Vr6ZqbmyMBHQhzU+um9erUEI7knEVHRcTHRiVWimvZvFFSpTiPx7Rtp/yvVXRdI4RczSs4evz0wcMnLl2+kpFxJTevgBIildq0ZedP6ecZY2W5HK2UEBsfF6OUDAsJiY+LqVeneudb2rRq0cg0DMdxyuK7J0TXdc6Z37LyC/wXLl4+dOTkwSMnjx4/k5Wd47cc27Yty84v8J06/bOsSE9bImSgKwtGqetv+IAktCzbcUTh96ZxzjnXNB4ZEdauzY13dGl/952d4mKjLctyN7r9/y9ROGd836Fjn6zesH7D1sNHTvot23GEI8Rvzw7T0HmZ7z0IKaWQhUIKKTljpmn06tE5dcrwpEpxtu1c040oTeO2be/Zf/TAoRO79h7ZvuvA6fSzfp/l81uOEIzSwiPGKKWUUk3jBLgr4R8Gikop23YYY82b1h/yxAP3393VMPRfXS03q09D18/8fO6V11eu/PjLc+cvaprGtcK1Py2HR8RKKS3L6dSh5TuvpMbERAohr8FqjWm6duFCxqatu95duXrXnkOXLl9RUmmaxlihcRRWVAAJ/0NI23Yoo/369Jg+cUhSpTi/ZZcbA7X1G7ZNfu6lvQePGYZeIfbZlVI+vzVsUN/ZKSN/e96R0jmvi+ma9svFjHdXrl750ZcHDp2QShaua6BBxZbwt1vH77fbtWm6IG3cjY3rWW57SClllC596/20F1/Pzr1q6DqpSPGMDA8NWb1ycdNGdazSWJRSSk1Dz8jMWvnRujeWf3D46OnfgmRQLjaTSuW47MKw4Uz6+e+27urUvmViQpxwdavGMPSlb66ckvqy33J0rYLdbYzSnKv5TRrUbt2icclXpJxzRunar74fMf75d/7+6eXMLF3XOEel1HVatmaaxuFjp4ePT/vlYoaLaz/D0D/6/OsZc15VimgV825jjB45froUvhFDv5yZNX7agv5DkrfvPqBpXNPwArzea0c9prHlh73zFy9361mrafxM+i/T05bmFfgq9PM+IjyshGsTj2nu3Hv4wYHjXnljpW0L0zCw6RIsBdyGrq94f81323a7kgHnjL361sqjJ84YFfmRL6Vs0qhOSfZgOGcrVq156PEJO3Yd9HiM8l/sAglLNwfFMrNy5r30dn6+r4wfvYaub9u+b/mKTyvWTgz5Xbl8pfjYJo3qFC8/XphpmPfS20PHzjp/4ZIrj0LgfiuToeubt+3+Ycf+Mo5AhJTvf7L+cmZ2hV6I2rb957531atdoxhJV0opo+z5BW+kLXhDSKkjAgxaCRmj+fkF677dUpYyMMZyr+Z9+9123ajAd55l2W1aNRkx+GEpi1yXSynVdW3pWyvnL3qn8ILg/g7qpl5K6Q879l3KuFJmtwLnbPe+I2d+Oscr7M3nCFEpIXbejDEJ8THFSE6Yhv7pmg0z574mpYSBkJBwzk+ePpdx+UqZvQw553v2H/VZFbXfqvC9N+mZJ9q2alKMagfTMHbsOTg+ZUFeXgGKYCDhr4vDK1nZefkFZbY3wxi9cDHTcUQF3Yi3LHtAv179H767GFUyuq6d/uncyPEvpJ+7gFIYSPjPjknLdjIysspGCEqpEPLy5cwK2v5vWfbNbZuljHuKMV7Uj6BpPDs7d8yUebv2HjKxFwoJ/4N8n4+U3c6+sBynIr4GbcdJiI99ftqouNgoIURRa9ykVDPnLlu7frNpmrihIeEftI2C/xoKapxPnzikbcsmRW1AoYRomvbya39/Y/kHeAdCQlDMaTOW5Qz88z0P9+lejC0l0zRWfPhF2ouvE/QBQkJQPHyW1aFd8+QxTzJa5NZBj8fctGXn5Ode8ls2R0ICEoLihYLVqyS+MH10THSkU8SsoK5rR4+dHpM872JGpoaEBCQExQ0FtWkTh7Ru0ciyixYKapxnXskeNXHO/oMnEApCQkCKPe/wycfuf+De2wt8/qImYC3HSZ7x8obN2z0eA1cSEgZUBQLI77KCXTu1nTj68cIxrqQo6VDO2fxFb/9t1Rq0R0DCQG8aXOL/NNC2a9eqOm/W2OioiKIWiBqG/u57n7+4aDlnDNcWEgJSvG5dr8czc8rwBnVrFjUU9HjMrzZsS575suMI1GdDQkCK2ychRw3pd/cdnfx+u6gpwb37j46eNPdKVi5G8UJCUEz8fqvnnZ2eGfqoFEXrFdQ0fv7CpTHJ806cTEd9NiQExd+MqV+3xszkYV6PWaR5kJwzn88/cdrCzdt2YzsUEgJS7LExYWEhs1NG1q1dwy7KYS+UUqVI6txlqz5Z7zFhICQEpJh5GqXUmGGP3tG1Q1HPeDQN/fV3PljyxntYhUJCUJK8vHXXHR2HDerrOKJIoaDHNFev/27WvGWKKCQkICEofijYpGGdtGmjvB6zSN26pqHv2HNwbPL87JyrqA6FhIAUOysYHh46a8qIG2pUsYsyv9DQtTPp54ePSzuTfg4LUUgIih8KCkc+O/yxbp3b+fz+Ik2syr2aPy5lwe59R0wDmzGQEBS/PM3pfW+3IU884AgReCTIGBNCzJjz6uovN6FDAhICUoK8vN20UZ3U5GFFCgUL67MXv/6P1956X9c1bMZAQkCKnRWMigxLSxlVrUpikY6e93rM9z9el/biG4yjPhsSghJ1b6kJzzzeuWNrX1EGNxmG/t3WXckzF/n8FuqzISEoUU7iwfvveGpgH8d2SMCxoK5rJ0//PHry3HO/XNRRnw0JQUlKtFvc2GD6hCEa44EfbKZrWlZWzjOT5uw/cAzboZAQlGj6cGxMVNq0UVWrJDoBz/BljFm2PXnmy+s3/GCiOhQSgpKEgpTS5LGDOrVv6Qt4bAyllDH64uLlf1u5GgkJSAhKHAred8eAR+4p0oFKpqGvWLX2xcXLGcZVQEJQEnx+q22rJjOTh2paEULBwnEVk55baNs2tkMhIShRKBgfGz07ZWRiQlzgB1wbur7/4PHRk+dmXsnBcYKQEJQwK0iTnx10c9tmvoB7BXVNu3Q5c0zy3BOnfsbkQgAJS1og+vij9w7od48dcCjIOcu5enXslPmbtuzGZgyAhKSEWcF2bZpOHjOIMxZgKFi4+zJzzmvvf7QOBgJIWCIcRyQkxKSljIqPiw4wK0gpNXR90bIVby7/0PSY2A0FkJCUoFtXabo2fcLTbVo2CXxsjK5rqz5Z9/yCNyUhDAoCSFgSbNse2O+eP/e9yw54irZpGlt/3Dt+2oK8vAIcJwggISlhVrDjzS0nj31CqUBPvDEM/eSpn0dNnPPLhcsYVwEgYUlDwSpJCWnTRsZGR4rAQkGN84zMrFET5xw4dBzVoQASliwUVErX+czJQ1s2a+gPLCfBGPNbdsqsxV9v3AYDASQsEYoQ27KffKx3n3tvC9BASqmu8YVL/7p8xWdIygNIWOJQ0Of/068ne9LAQ8Hl//h8/qJ3NI2jPhtAwpKGgjWrVU6bNjIqMjzAUNA0ja83bpsya5FlOajPBpCwpFlBXddmTB7atFHdABeipqEfOnpy7JT5mZnZOE4QQMKSlmg7whn25EO9e3WzLCvA4wQvXMp8ZuLcw0dPIyEBICEp8XEudtdb2z47or9UAdWHcsYKfP7x0xZs/H6n12PiAgJISEpWGePUrF4lLWV0eFioEDKQhASh9PkFb37wyVemie1QAAlLfJxLiNcza8rwRg1uCHBoha5rb7370eJlKzjHdiiAhCUPBR0xdFDfe+/+kxVYibbHNNes+25a2hIhJGMwEJQPCYt0JiYpZwWid3RpP2bYo44jVGAJiR27D45Jnp+bm4/tUFCOJKygSzLbcerWrj4rZURYaEggx7nouvZT+vnRk+ak/3we26EAy9FSCQW9aSkjG9avZQXQqcQYy8srmPjcwh92HkBtGoCEpXGyp5CjhvTrftstfr8dyKteSTVz7qsfr/4WCQkACUmpjI25+46OI4c8IoQMJKDVde315R+8+utxgrh+ABKWOCvYoP4NqVNHhHo9AZ7sKaWKi43WdZ0oXD8ACUlJT/YMC/POmjqids1qVsBDK4QQvXt2fWpgb9t2oCGAhCUKBZVSz44YcGfX9n7LKto/JOrZEQM6d2gV+MQnACDh7wtErfvu7jJsUN/A59j/6ys0Oio8NWVE5cR4IQQuJoCEpBgHKjVqUHv6pKGGoQcYCv5uO8ducWOD5LGDAu/3BQAS/vM9FhUVMee5Z2rVqGzbTklMfuTBu/7ct0fg8SQAkPDXUHDciP5dO7UtYUSnlOKcTXl2cIumDYoUVQIQ1BIW+Pz39+z61MAH/JZdKiMwKifGp04dERUREUjfEwDBLqFt282bNpg+6WnD0EsrkPNZ9q0dWo0Z9qhUEqEhgIT/LRSMjHjhuVElDAV/vyp1HDF00IP3dA+0AQoAFqShIFETnhnYqX3pJ/eklKZhTJ/0dN0bqluWgzsMQMI/7hXse98dT/bvbdvOtUgoFHZCPTd5qNdrSCxLASQkv8sltGrWcMakobquXbucnt9v9bzz1qcG9nEcB4lDAAn/rdQzOjoiLWVkUmJcaYaCf9gSJeXYYf07tm9pIWMBIOE/Z21QOnnMoI4dWpVKTuK/BodRkRFpKSOrVq5kOwgOASQkxO+3H+nTY1D/+2yrjIpaLNtu2bzRpLGDOOMoZwPBLqHfslo2bzBl3GDOmCxDH3w+f78Huv+5711+C+VsIIgldIRIiIudO2NMUmKc7YgyXgNzxpLHPNG6eSMLHgIXJFTlIhTknE0dN7h922auaOA4onJSwuyUkTHRkShnA2U+d7QcWGjbzmMP9+r/8N0uLgh9fqvjzS1GDennoOEQBOFyVBESHxula5q7WyOW7Qx5/MFe3Tv7UM4Ggm34r67xJa+/9/WmH03DcHecqddrpk4Z1qBuTWQsQHC9CRlj2blXp81e8svFDI1zdxfGtWtVm5k8zOsxhURwCIJpd9TQ9e27D6a9+LpUyt2jWizL6nHbLUOf6OvYCA5BkOUJTUN/Z8Vnqz5Z7+6keqWIkGrMsP5dOrXBdDYQXBJSSh1HzJq37NjxM4arZ7YIIcLCvKlTR1Stkug4eB+CYCpb03Xt5OmzKbOX5OX7GGPuBofNm9SbOm6wpnGJ4BASBtWnNUz9kzUbXnv7fV3T3C6jsx/uc+djD/eybOyUQsJgghLCOV+w5K+btu7ymIbLLR2KTBg9sHWLxoEc/wQg4fUD5yzzSnbKrMUXL2W6m7FwhKiUEPv89FHxsVEoZ4OEwYVpGNt27Jv94utSKXfLCSzL7tC22YTRA38dfAMgYRAFh4b+zopPV328zt0ymsLg8PFH77u/Z9cCnx+3IyQMpo9NqW2L6S8s3XfwmNuZQ6XrWsqEIU0b1bWxSQMJgwpN4z+ln09JW5KXV+B6xqJWjSqzU0aEhXmRsYCEQRYcmsa6r7csXvYPXePE7Rlw3W5tN2JwP0cIBIeQMIiglHLOFr767pffbDXdXpQKIUY+1e/OLu1RzgYJg+zzM5aTc3XyjJdOp5/X3S1nkzI01DtzyvCaNaqgnA0SkmDbKT145OTMOa/atuN6xqJR/RumjX+Ka1xiUQoJgyxzqL//8bo3ln/o7k4pIcRv2b3vuW3wY70d7JRCwmALDgkhL/zlrc1bd7seHBJCJowe2OGm5hiEAQlJkJWz8YzMrOSZL1+4dEVzdbNUCBETHZk6dXhCXLTAYChIGGyL0h927p81/zXldjmb32+1btF48thBlFJkLCBhcGHo+vIVn/991VrT7eDQtp2Bj9zz0P13YnQ3JAy2jAUVQsyc89qe/e6XszHKpo4f3KxJPXgICUmwlbOdPX8heebLWVk53O1ep6pVElOTh0eEh6LXCRIGXa/T+g1bF7zyLufM7ZOk/F1ubTt2eH+l0OsECYNvk+bVt1Z+/uVG0+UGfOI44uknHuxxR0eUs0HCoCtny8v3TZ21+PjJn9ydzial9HrMWcnD6tetiYE0kJAE2U6pduTYmamzFpeH6Wx1a9eYNvFp0zSwKIWEwYXHND5ds2HZ26tcz1j4/FbPOzsNGdgHhxxCQhKEg6EWLPnrt99tdz1joaQaO7z/rbe0RsYCEgZdOVvmlewpqYvOX8hwuZxNyuioiBeeG121cgLOdYKEQdfrtGP3wVnzlgmhmNu9Tjc2rjt5zCDGGIJDSBh0Hr773uoVH6xxN2NBCLEsp1+f7o891BPBISQkwdbrJIRInbts977D7gaHUkrGWPKzT7Zp2RgeQsLgQte1c+cvTEldnJObx13NWDhCVIqPSZ0yIjoqwkGvEyQMskWp8fXGH15a+jfGmMu9Tpbd8eYW40YOQDkbJCRBWN69aNnf1327xTRdzhxatjOo/3333dUFGQtIGHzlbHkF09JeOXvuoqa5XM7mMc0Zk4c1rFfLsuEhJAyyndJ9B4+lzlsmhHB3UWo7Ts0alVOTh4eFhqDXCRIGXQP+31auXrFqrfvT2fxWj9tvGf7kww7S95CQBFnGQio1a/7r+w4cKw+DMIYPfqhr53aYzgYJ/4DreNtO4zz95/PT0pbkXs13t/dXSBkZETZ76oga1ZLwPoSEf3A8Nbmuz5P58ustL7/2d86466O7mzaqM33S04ZhKImMBSQMpkWppvFFy1Z8s+lHw/3DRq0+vW57rF8vLEohYfCdJ5N7dUrqovSz53VXMxZKEULU+FED2t/UDOVskJAE207pzr2HZs9/Qyrp7qLUcUSluNjZKSPj4qJxrhMkDC68HnPFB2vffW+16xkLy7Juat100jOPY3Q3JAy+HgtHzJq/bM++I4buagM+IZZlD+x3T597b0NwCAlJ0I0MPndx0oyXMrNy3M1YKKU0XXtu4pDmTeojOISEwYVpGt9+t/0vS/6quTq3mxBi207VyokzkoeGh4cKiXI2SEiCa0riq/9v5UdrvvWY7mcsunVuN2bYo1JKBIeQMLgyFgUF/qmpiw8fO+1uxoIQ4jhi2KC+3bt1QK8TJCTB1oB/4lT6lFmLCnw+d4NDKaXX65kxeVit6pVtjO4O3trRoFwImaaxZt3mhUv/xjmnLmcs7Ab1as1IHubxmBLlbEFaO0ppEF5TSghn7C+vvPvZF5vKwXQ26767uzzZ/37HcWAhlqMkqOZ2F/h8yTNfOnT0lMuZQ0WklONHDejYvqXfh8whJAyq4FDTTpxMnzzj5ZzcPHcPGxVCRkWGpyYPT0qKRzkbJAy64HDtV5sXLn3X9cyh37Jbt2g09dknOcfobkhIgi5zuOSNf6z+cmM5yBza/fr0eOj+7shYQMKgyxxezStITl187GS6u4eNKqW4xlImDG7VrCE8hITBd9jo8dMTpy3IznE5OHQcUTkpPnXK8KjIMJSzBU+eEFeYEEI8prF6/eYXFr7JqMtpG7/f6tSh1bgRA4QjEBxe/xIqQgxTK8uFn+v7H//3+3Dpmytfe/sDw9Bd9FAp4jjO4AG97+/ZFT0W17mESilT1yrFx6qyCnh0TUuIiym35QGMMSnlc88v/eCT9abL5zopj8ecPW1Uy2YN/X54eP1KKJWKjYkMDwstszWPkLJyUryu8XK7yuKc5xUUjJ4098PPvg4J8bj4vLBtp2rlhBdnj0tKjENZqfs3huGNukYT2ps0qN3/4Z6maZSNFZTSvDzfh599LaUsz+/DvPyCjVt2xsVG39i4LiGuDaEQQlSrmli1cqV132yxbIcxChmuNwmFkL17du3V409l+KBV0VGRH6/+JvNKNmOsPFe05eUVfPHVZkZp21ZNdE2TLnkopWrasI6u6xu/3yGlCs5C3+tWQqWUruvjRz1Wq3qVMtwKp17TOHrizLbt+3RdI+U7eSil2rB5e1Z2bod2zUO8HreOc5FStWtzI1Fq05YdQVtwf31KaNtOm5aNnxn2KOesLJ/yhq7puvHZF5scxynn9xOllDH64879h4+dat28UXxctHuJO9X+pua242z9cS8hFB5eDxIqpQxdm5UyolmT+mVcLiylrFWj8qGjp/YcOOp6Y3tAHnJ+6MjJdd9ui4oMb9SgNudclrmKShFKWcf2LR1HbNu+T0qF+LDCS+jzWbd3uXniqIGuPNp1XaualPDR59/4LZuV+4c6JUTTeMblrLXrN5/+6Vzj+jdUSoiVsqxPwFZKUUI739I6xOP5/oc9fst2dyYAJCzpQrRa1cS/PD++clKCK3GOFKpKUoIUcuP3OymtGIurws6GXXsPf/HV96Gh3ob1ank8pnTjEXZz2+bVqyZu27EvO+dqea58gIT/V1oiKjL81YUpHdu1dLcao13bGy9fztq2Yx/nvEJ4WHi2TOaVnC+++n7n3sOhXm+Nakler6csVVSKSKWaNa1/y00tjp44ferMWcYYQsSKJKHfsuNioxc+P6FHt1v8luXuFGrOWYebWlzOzNq193BFeR8WvhIJIUdPnPl07YYfd+0PCw2pVaOy12MSSspsQowQolqVxDu7dbBtsffgUZ/PDxUrgIRSKp/fatyg9tIFU7p3LRcD9pRSpml063yTrms/7Dzg91uM8QpxI1FKNc6VUsdP/PT5l5s2fr/Ttp34uOjo6EjGyqgfVwgREuLtcmvbm9s2y7yScyb9vM9vMYaN03IpoRDSsqzQEG/f+29fMPvZljc2LD/nHyilOOed2rdsULfmyTNnz/9yyREOryAP9cLVqRDyzE/nVq/btHb95lOnz0VFRcTFRns8Buf8Wr8YC22vXatar+6dmzaqq5T65eLlq3n5jiMooww2lu7XHRpTMxDZfgtOlFKKKEIoUapqlUrt2zbr/1Cvjje3oIyWz/klpmFcvpL13odffrLm2517DuXm5lNGCSGUEvq/RwlzjZfnG8txhBAiIiKsRdMGt/2pXfubmjVrUt/rMZVSUikppLxmUlJKDV23LOvYyfSPV3+9dfv+g4dPnL+Q8W+j5TjHbuo1lzAuNioiPExKxSgxPWZEeGhSYnyXjm1ubtusWtVEXdNs2ynPzWmMMcPQs7Jzjp34ad03W/fsP3Lx0pX8/ALbcQofKxcvZeblF5Tzl6SUSgghhIiPi659Q7XWzRu3b9usQb1a8XHRMdGRnDPhSCGlUr+WwZXiN0Ip5Zzpmpadc/WXCxmHj5/evHXXydNnr2Rl5xf4L166nHE5C4vVayVh4Rc5M3lYvwd6+P02YzQiPNTr9RClCKFSSkdUmN5QxpimcUoooUpKkpt7Nd/np5QKIUZPeGHNV5vdnU1YpChACFG4HomPja5Xp3qtGlXq163ZsN4N9erUiI2JMnTNMIzCaRqFr0mlZKmkHxljnLN/XTU4jpi36J2Zc18zDR06FY+AykqiIyMSK1dy/BYhSv3zu1SMUYNpFe0jK6IIozQqKiKaUkqpIxyP1ySKVKChpr8t/7Kyc77ftmfTll26pnlMwzSNhITYOrWq1a5ZtUa1pPi4mPj46NjoyMiIsKjIiNBQb6kPOwgJCwkPC4FI13w52uLGhrVrVXWryPha16xIpbZt33v2/MXy3HsR4Jn1/xolCim9HjM8LDQ01Ov1mCFej9frCQ3xhoWFeEyDEFpaT4TDR0/tOXCUM4SF11JCxxFCitL62srdi5FQXePseryHCp0sXLz8c0ettP8nnHOU11zz5aimcY3gKlfIc7w5pRiph5GHAABICAAkBABAQgAgIQAAEgIACQEAkBAASAgAgIQAQEIAwP/yP0APeEkmiigQAAAAAElFTkSuQmCC">
+<h1>KUANTILE</h1><p>Trading education without the hype: strategy, mindset and live sessions, explained clearly.</p>
+<div class="btns"><a class="btn p" href="https://www.youtube.com/@kuantile_fx">Watch on YouTube</a><a class="btn" href="https://www.instagram.com/kuantile.fx/">Follow on Instagram</a></div></div></header>
+<style>
+section{padding:84px 0}h2{font-size:clamp(28px,4vw,42px);margin-bottom:12px}.sub{color:var(--mut);max-width:620px;margin:0 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;border-top:4px solid var(--c)}
+.card h3{font-size:22px;color:var(--c);margin-bottom:10px}.card p{margin:0;color:var(--mut);font-size:16px}
+.tag{display:inline-block;font-size:13px;letter-spacing:1px;margin-bottom:14px;color:var(--c)}
+</style>
+<section id="live" class="alt"><div class="wrap" style="display:flex;gap:40px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><div class="pill"><span class="dot"></span>LIVE ON YOUTUBE</div><h2>Trade and learn together</h2>
+<p class="sub" style="margin:0">Join the live sessions on YouTube. Subscribe and turn on notifications so you never miss a stream.</p></div>
+<a class="btn p" href="https://www.youtube.com/@kuantile_fx">Subscribe @kuantile_fx</a></div></section><section id="series"><div class="wrap"><h2>Three ways to learn</h2><p class="sub">Clear, honest lessons that build from the basics. No signals, no "get rich" promises.</p>
+<div class="grid">
+<div class="card" style="--c:var(--g)"><span class="tag">SERIES 01</span><h3>Strategy Breakdown</h3><p>From your first candle to advanced market structure, liquidity, entries and timing, in four levels.</p></div>
+<div class="card" style="--c:var(--y)"><span class="tag">SERIES 02</span><h3>Trader Mindset</h3><p>Psychology and discipline, with ideas from the best trading and self-improvement books.</p></div>
+<div class="card" style="--c:var(--r)"><span class="tag">SERIES 03</span><h3>● Live Streaming</h3><p>Markets and lessons in real time. Ask questions and watch the process, step by step.</p></div>
+</div></div></section><section id="curriculum"><div class="wrap"><h2>Strategy Breakdown: zero to advanced</h2><p class="sub">Four levels, one block per topic. Level 1 is quick basics, Levels 2 to 4 explain each concept, how to use it, and where it fails.</p>
+<h3 class="lh" style="--c:var(--g)">Level 1 · Basics</h3><div class="tg"><article class="tb s" style="--c:var(--g)"><span class="n">01</span><h3>Day trading vs swing trading</h3><p>Two styles with different time commitments. Pick the one that fits your life.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">02</span><h3>Anatomy of a trade</h3><p>Entry, stop, target, size and exit: five parts of every plan.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">03</span><h3>How a candle forms</h3><p>Open, high, low and close, built tick by tick.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">04</span><h3>Stop loss</h3><p>The price where your idea is wrong. Decide it before you enter.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">05</span><h3>Support and resistance</h3><p>Zones where price has reacted before.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">06</span><h3>Trend vs range</h3><p>Know which market you are in before choosing a strategy.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">07</span><h3>Timeframes</h3><p>Use a higher timeframe for direction, a lower one for entry.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">08</span><h3>Order types</h3><p>Market, limit, stop and stop-limit orders.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">09</span><h3>Trading sessions</h3><p>Sydney, Tokyo, London and New York behave differently.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">10</span><h3>Risk and reward</h3><p>Plan reward as a multiple of the risk.</p></article><article class="tb s" style="--c:var(--g)"><span class="n">11</span><h3>Trading journal</h3><p>Log every trade so your results become data.</p></article></div>
+<h3 class="lh" style="--c:var(--y)">Level 2 · Intermediate: structure and liquidity</h3><div class="tg"><article class="tb" style="--c:var(--y)"><span class="n">01</span><h3>Why price hunts your stop</h3><p><b>What it is</b>Large institutions trade sizes that cannot fill at one price, so they need plenty of orders on the other side. Those orders cluster where stops and breakout entries sit.</p><p><b>How to use it</b>Ask where the obvious orders are (above highs, below lows) before asking where price will go.</p><p class="wo"><b>Watch out</b>This is a framework, not proof. Not every spike is a hunt.</p></article><article class="tb" style="--c:var(--y)"><span class="n">02</span><h3>Swing highs and lows</h3><p><b>What it is</b>A swing high is a high with lower highs on both sides. Short-term swings are the small ones; an intermediate high is a short-term high with lower short-term highs beside it; a long-term high is the same idea one level up.</p><p><b>How to use it</b>Mark swings on one timeframe at a time. The intermediate and long-term swings are your key levels.</p><p class="wo"><b>Watch out</b>Different teachers use slightly different swing rules. Pick one and stay consistent.</p></article><article class="tb" style="--c:var(--y)"><span class="n">03</span><h3>Fractals</h3><p><b>What it is</b>Price moves look alike on every timeframe. A daily move is built from smaller 1-hour moves, which are built from 5-minute moves.</p><p><b>How to use it</b>Take bias from the higher timeframe, then look for the same structure on a lower one to time the entry.</p><p class="wo"><b>Watch out</b>Switching timeframes until you find a picture you like is not analysis.</p></article><article class="tb" style="--c:var(--y)"><span class="n">04</span><h3>Break of structure (BOS)</h3><p><b>What it is</b>A candle closes beyond the previous swing in the direction of the trend, which suggests the trend continues.</p><p><b>How to use it</b>Mark the swing that was broken, then wait for a pullback instead of chasing.</p><p class="wo"><b>Watch out</b>Decide in advance: wick or close? A close is the stricter, safer rule.</p></article><article class="tb" style="--c:var(--y)"><span class="n">05</span><h3>Change of character (CHoCH)</h3><p><b>What it is</b>The first break against the trend. In an uptrend, price closes below the most recent higher low.</p><p><b>How to use it</b>Treat it as an early warning that the trend may be shifting, then look for confirmation.</p><p class="wo"><b>Watch out</b>A CHoCH is not a guaranteed reversal. Many fail and the trend resumes.</p></article><article class="tb" style="--c:var(--y)"><span class="n">06</span><h3>Inducement</h3><p><b>What it is</b>A minor pullback or small swing that looks like an easy entry or stop level. Price often takes it first, then moves to the real zone.</p><p><b>How to use it</b>Do not enter at the first obvious pullback. Wait for the minor level to be taken, then react at your zone.</p><p class="wo"><b>Watch out</b>Not every minor level is a trap. Without a higher-timeframe zone, skip it.</p></article><article class="tb" style="--c:var(--y)"><span class="n">07</span><h3>Liquidity 1: where orders sit</h3><p><b>What it is</b>Buy-side liquidity sits above highs (stops of shorts and breakout buyers). Sell-side liquidity sits below lows. Equal highs or lows are the most obvious clusters.</p><p><b>How to use it</b>Mark equal highs, equal lows and previous day, week and session highs and lows. These are likely targets.</p><p class="wo"><b>Watch out</b>The more obvious a level looks, the more crowded it is.</p></article><article class="tb" style="--c:var(--y)"><span class="n">08</span><h3>Liquidity 2: sweeps</h3><p><b>What it is</b>Price pokes through a level, takes the orders, then closes back inside the range. It is a rejection, not an acceptance.</p><p><b>How to use it</b>Wait for a close back inside, then look for a CHoCH on a lower timeframe before entering.</p><p class="wo"><b>Watch out</b>If price closes and holds beyond the level, it is a breakout, not a sweep.</p></article><article class="tb" style="--c:var(--y)"><span class="n">09</span><h3>Fair value gaps</h3><p><b>What it is</b>A three-candle pattern where the wicks of candle 1 and candle 3 do not overlap, leaving a gap in candle 2. It marks fast, one-sided movement.</p><p><b>How to use it</b>Watch for price to return into the gap. Entries can be taken as it reacts, with a stop beyond the gap.</p><p class="wo"><b>Watch out</b>Gaps are filled often, not always. Small gaps in a ranging market mean little.</p></article></div>
+<h3 class="lh" style="--c:#38BDF8">Level 3 · Advanced: zones, bias and entries</h3><div class="tg"><article class="tb" style="--c:#38BDF8"><span class="n">01</span><h3>Order blocks</h3><p><b>What it is</b>The last opposite candle before a strong move that breaks structure. The last down candle before a strong up move is a bullish order block.</p><p><b>How to use it</b>Mark the block, wait for price to return, and enter with confirmation. Stronger blocks take liquidity first and leave a gap.</p><p class="wo"><b>Watch out</b>Many blocks exist on a chart. Only trade those with a clear reason, not every one.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">02</span><h3>Order flow</h3><p><b>What it is</b>The direction of the structure: higher highs and higher lows is bullish flow; lower highs and lower lows is bearish flow.</p><p><b>How to use it</b>Trade with the flow until a CHoCH. Buy dips to bullish zones in bullish flow.</p><p class="wo"><b>Watch out</b>Flow on a 5-minute chart can fight the daily chart. Higher timeframe wins.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">03</span><h3>Point of interest (POI)</h3><p><b>What it is</b>The zone where you expect a reaction. It combines the ideas above: order block, gap, liquidity and structure.</p><p><b>How to use it</b>Rank candidates. The best POI is on a higher timeframe, matches your bias, follows a sweep and sits in discount or premium.</p><p class="wo"><b>Watch out</b>Fewer zones, better trades. If everything is a POI, nothing is.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">04</span><h3>Block types</h3><p><b>What it is</b>Common variants: a breaker is an order block that failed and now acts from the other side; mitigation and reclaimed blocks are related ideas about blocks that are revisited.</p><p><b>How to use it</b>Choose one definition, write it down and test it on past charts.</p><p class="wo"><b>Watch out</b>Definitions differ between teachers. Be consistent rather than collecting names.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">05</span><h3>Premium and discount</h3><p><b>What it is</b>Take a swing range and split it at 50%, called equilibrium. Above is premium (expensive), below is discount (cheap).</p><p><b>How to use it</b>In a bullish bias, look to buy in discount. In a bearish bias, look to sell in premium.</p><p class="wo"><b>Watch out</b>Equilibrium is a reference, not a signal by itself.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">06</span><h3>Bias</h3><p><b>What it is</b>Your directional view, taken from higher-timeframe structure and the location of liquidity.</p><p><b>How to use it</b>Write one line before the session: "Bias is bullish while price holds above X". Take trades only in that direction.</p><p class="wo"><b>Watch out</b>Bias is a hypothesis. Define what would prove it wrong.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">07</span><h3>Top-down analysis</h3><p><b>What it is</b>A fixed routine: higher-timeframe bias, then the zone, then lower-timeframe confirmation, then entry.</p><p><b>How to use it</b>Use the same three timeframes every time, for example 4H, 1H and 5M.</p><p class="wo"><b>Watch out</b>Skipping a step is how most bad trades start.</p></article><article class="tb" style="--c:#38BDF8"><span class="n">08</span><h3>Entry models</h3><p><b>What it is</b>Two common models: a limit order at the zone, or a confirmation entry after a CHoCH inside the zone.</p><p><b>How to use it</b>Place the stop beyond the zone or swing, target the next liquidity, and skip trades under 1:2.</p><p class="wo"><b>Watch out</b>Confirmation entries are safer but give a smaller reward and sometimes miss the move.</p></article></div>
+<h3 class="lh" style="--c:var(--r)">Level 4 · Extreme: timing, system and review</h3><div class="tg"><article class="tb" style="--c:var(--r)"><span class="n">01</span><h3>Killzones</h3><p><b>What it is</b>The hours when large players are most active. The London and New York openings are the usual ones; sources define exact times differently (often quoted in New York time).</p><p><b>How to use it</b>Plan to trade only inside your chosen window. The Asian range often sets up the London sweep.</p><p class="wo"><b>Watch out</b>Daylight saving shifts the hours. Check the clock each season.</p></article><article class="tb" style="--c:var(--r)"><span class="n">02</span><h3>Optimal trade entry (OTE)</h3><p><b>What it is</b>A retracement zone between 62% and 79% of an impulsive leg, often 70.5% marked as the midpoint.</p><p><b>How to use it</b>Use a Fibonacci tool on the leg that broke structure and look for an order block or gap inside the zone.</p><p class="wo"><b>Watch out</b>OTE alone is not a reason to trade. It needs a bias and a zone.</p></article><article class="tb" style="--c:var(--r)"><span class="n">03</span><h3>Central bank dealing range (CBDR)</h3><p><b>What it is</b>A quiet range, often defined as 14:00–20:00 New York time, used to estimate how far the next day may extend.</p><p><b>How to use it</b>Measure its size and project multiples of it above and below to find likely targets.</p><p class="wo"><b>Watch out</b>Definitions vary and the projections are guides, not promises.</p></article><article class="tb" style="--c:var(--r)"><span class="n">04</span><h3>Narrative</h3><p><b>What it is</b>The story of the day in one paragraph: where is the big liquidity, what has been taken, and which side is likely next.</p><p><b>How to use it</b>Write it before the session. Trade only if your setup matches the story.</p><p class="wo"><b>Watch out</b>A narrative you cannot disprove is not useful. Add a "wrong if" line.</p></article><article class="tb" style="--c:var(--r)"><span class="n">05</span><h3>Full walkthrough</h3><p><b>What it is</b>One trade from start to finish: bias, zone, sweep, confirmation, entry, stop, target and review.</p><p><b>How to use it</b>Follow the checklist for every trade until it is automatic.</p><p class="wo"><b>Watch out</b>If a step is missing, the trade is a guess.</p></article><article class="tb" style="--c:var(--r)"><span class="n">06</span><h3>Backtesting</h3><p><b>What it is</b>Testing your rules on old charts to see if they have an edge.</p><p><b>How to use it</b>Write the rules first, test at least 100 trades, record results in R and include costs.</p><p class="wo"><b>Watch out</b>Hindsight makes any setup look good. Do not tweak rules to fit the past.</p></article><article class="tb" style="--c:var(--r)"><span class="n">07</span><h3>Position sizing for this style</h3><p><b>What it is</b>Stops beyond zones vary in size, so lot size must change each trade.</p><p><b>How to use it</b>Lots = risk ÷ (stop pips × pip value). Keep risk at a fixed small percentage.</p><p class="wo"><b>Watch out</b>A wider stop means a smaller position, not a bigger risk.</p></article><article class="tb" style="--c:var(--r)"><span class="n">08</span><h3>Journaling and review</h3><p><b>What it is</b>Recording screenshots, setup, result in R and whether you followed your plan.</p><p><b>How to use it</b>Review weekly: best setup, worst setup, and which rule you broke.</p><p class="wo"><b>Watch out</b>Reviewing only your wins teaches nothing.</p></article></div></div></section><section id="math" class="alt"><div class="wrap"><h2>Basic maths for forex trading</h2><p class="sub">You do not need advanced maths to trade, just these 12 ideas. Examples use a $10,000 account and a USD-quoted pair like EUR/USD.</p><div class="mg"><div class="m"><h3>1 · Pips and lots</h3><p>A pip is the 4th decimal place (0.0001; 0.01 for JPY pairs). One standard lot is 100,000 units.</p><code>1 lot on EUR/USD: 1 pip = $10<br>0.1 lot: $1 per pip</code></div><div class="m"><h3>2 · Percentages and returns</h3><p>Gains and losses are not symmetric. Always think in percent of the account.</p><code>50% loss needs +100% to recover<br>Recovery = loss ÷ (1 − loss)</code></div><div class="m"><h3>3 · Risk per trade</h3><p>Decide the risk first, in money, as a small % of your account (many traders use 0.5–1%).</p><code>$10,000 × 1% = $100 risk</code></div><div class="m"><h3>4 · Position size</h3><p>Your stop distance decides the lot size, never the other way round.</p><code>Lots = risk ÷ (stop pips × pip value)<br>$100 ÷ (25 × $10) = 0.4 lots</code></div><div class="m"><h3>5 · Risk:reward</h3><p>Reward divided by risk. Target 50 pips with a 25-pip stop gives 1:2.</p><code>R = reward ÷ risk = 50 ÷ 25 = 2</code></div><div class="m"><h3>6 · Break-even win rate</h3><p>The win rate you need just to break even at a given risk:reward.</p><code>Win rate = 1 ÷ (1 + R)<br>1:2 → 33% · 1:1 → 50% · 1:3 → 25%</code></div><div class="m"><h3>7 · Expectancy</h3><p>The average result per trade, measured in R. Positive means an edge (before costs).</p><code>E = W × R − (1 − W)<br>40% wins at 1:3 → 0.4×3 − 0.6 = +0.6R</code></div><div class="m"><h3>8 · Leverage and margin</h3><p>Leverage lets you control a position bigger than your cash. It magnifies losses as well as gains.</p><code>Margin = position value ÷ leverage<br>$30,000 at 1:30 → $1,000 margin</code></div><div class="m"><h3>9 · Spread and costs</h3><p>Every trade starts slightly negative. Costs add up fast on short-term trades.</p><code>Cost = spread (pips) × pip value × lots<br>1.2 pips × $10 × 0.4 = $4.80</code></div><div class="m"><h3>10 · Compounding</h3><p>Small steady returns grow, and the order of wins and losses matters.</p><code>Final = Start × (1 + r)ⁿ<br>$10,000 at 2%/month for 12 months ≈ $12,682</code></div><div class="m"><h3>11 · Drawdown and losing streaks</h3><p>Even a good strategy loses several in a row. Smaller risk per trade means smaller drawdowns.</p><code>10 losses in a row at 1% risk ≈ −9.6%<br>at 5% risk ≈ −40%</code></div><div class="m"><h3>12 · Volatility and ATR</h3><p>Average True Range measures how far price normally moves. Use it to set stops that fit the market.</p><code>TR = max(H − L, |H − prevClose|, |L − prevClose|)<br>ATR = average of TR over n periods</code></div></div>
+<p class="note">Examples are simplified for learning. Pip values change with the pair and your account currency.</p></div></section><section id="mind"><div class="wrap"><h2>Trader Mindset</h2><p class="sub">The mental side, where most traders win or lose.</p><div class="tg"><article class="tb s" style="--c:var(--y)"><span class="n">01</span><h3>Loss aversion</h3><p>Losses feel about twice as strong as equal gains. That pushes people to hold losers and cut winners.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">02</span><h3>Patience</h3><p>Most of trading is waiting. Paid for the setup, not the activity.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">03</span><h3>Revenge trading</h3><p>Trading to win back a loss. Set a daily loss limit and stop.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">04</span><h3>FOMO</h3><p>The trade you missed is not a loss. Chasing it can be.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">05</span><h3>Process vs outcome</h3><p>Judge the decision, not the result of one trade.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">06</span><h3>Overconfidence</h3><p>Winning streaks make people size up. Keep risk fixed.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">07</span><h3>Thinking in probabilities</h3><p>Any single trade can lose. Think in series of trades.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">08</span><h3>Fear of pulling the trigger</h3><p>Shrink the risk until acting is easy, then build up.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">09</span><h3>Luck vs skill</h3><p>A good month can be luck. Judge over many trades.</p></article><article class="tb s" style="--c:var(--y)"><span class="n">10</span><h3>Systems over goals</h3><p>Goals set direction. Daily systems decide results.</p></article></div></div></section><section id="follow"><div class="wrap"><h2>Follow Kuantile</h2><p class="sub" style="margin:0 auto">New lessons every day on Instagram, live sessions and videos on YouTube.</p>
+<div class="soc"><a class="btn" href="https://www.instagram.com/kuantile.fx/">Instagram · @kuantile.fx</a><a class="btn" href="https://www.youtube.com/@kuantile_fx">YouTube · @kuantile_fx</a></div></div></section><footer><div class="wrap"><p>© <span id="y">2026</span> Kuantile</p>
+<p>Disclaimer: all content is for educational purposes only and is not financial advice. Trading involves substantial risk of loss. Past performance does not guarantee future results.</p></div></footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear()</script>
+<div id="tm" role="dialog" aria-modal="true" aria-labelledby="tt"><div class="tp" id="tpb"><button class="x" id="tx" aria-label="Close">×</button>
+<div class="lv2" id="tl"></div><h2 id="tt"></h2><div class="sum" id="ts"></div><div class="main" id="tc"></div>
+<div class="nav"><button id="tprev">← Previous</button><button id="tnext">Next →</button></div></div></div>
+<script id="my-content">
+/* ============================================================
+   YOUR CONTENT: add your lessons here.
+   Each topic has an id (shown when you open a topic, in the address bar as #l2-04).
+   Write HTML between the backticks. You can use <h4>, <p>, <ul><li>, <img src="...">.
+   Level 1 = l1-01 ... l1-11 | Level 2 = l2-01 ... l2-09 | Level 3 = l3-01 ... l3-08
+   Level 4 = l4-01 ... l4-08 | Mindset = m-01 ... m-10
+   Example:
+   MY_CONTENT["l2-04"] = `<h4>How to mark a BOS</h4><p>Your text here...</p>`;
+   Optional YouTube video for a topic (use the video ID):
+   MY_VIDEO["l2-04"] = "dQw4w9WgXcQ";
+   ============================================================ */
+const MY_CONTENT = {};
+const MY_VIDEO = {};
+
+/* ---------- LEVEL 2 · Intermediate: structure and liquidity ---------- */
+
+MY_CONTENT["l2-01"] = `
+<h4>The idea in one line</h4>
+<p>Big orders need someone on the other side, and the easiest place to find that crowd is where other traders keep their stops.</p>
+<h4>Why it happens</h4>
+<p>A fund that wants to buy 500 lots cannot press one button at one price. It needs 500 lots of sellers. A stop loss on a long trade is a sell order, and so is a breakout sell entry. Both sit just below obvious lows. When price dips there, those sell orders fire, and the large buyer fills against them.</p>
+<p>The same works in reverse above highs: short stops and breakout buys are buy orders, which a large seller can use.</p>
+<h4>Example</h4>
+<ul>
+<li>EURUSD has a clear double bottom at 1.0800. Most retail longs put stops at 1.0790 to 1.0795.</li>
+<li>Price drops to 1.0785, triggers those stops, then the candle closes back above 1.0800.</li>
+<li>Price rallies 60 pips. The low was not support failing; it was a pool of orders being used.</li>
+</ul>
+<h4>How to use it</h4>
+<ol>
+<li>Before each session, mark the obvious levels: equal highs and lows, yesterday's high and low, the session range.</li>
+<li>For each level ask: "If price breaks this, whose stops get hit?"</li>
+<li>Do not put your own stop exactly where everyone else does. Either place it beyond the level with a buffer (for example 1x ATR), or wait for the level to be taken before entering.</li>
+</ol>
+<h4>Watch out</h4>
+<ul>
+<li>Your broker is not hunting you personally. One retail stop is too small to matter; it is the crowd of stops that attracts price.</li>
+<li>Some breaks are real breakouts. If price closes and holds beyond the level, accept it.</li>
+</ul>
+<h4>Practice</h4>
+<p>On a 1-hour chart, find 10 obvious lows from the last month. Count how many were briefly broken and then reversed, and how many broke and kept going. Write the numbers in your journal.</p>
+`;
+
+MY_CONTENT["l2-02"] = `
+<h4>The idea in one line</h4>
+<p>Swings are the skeleton of the chart. Every structure tool later in this level (BOS, CHoCH, liquidity) depends on marking them the same way every time.</p>
+<h4>The rules</h4>
+<ul>
+<li><b>Short-term high (STH):</b> a candle whose high is higher than the candle on each side of it. A short-term low (STL) is the mirror.</li>
+<li><b>Intermediate high (ITH):</b> a short-term high with a lower short-term high on each side.</li>
+<li><b>Long-term high (LTH):</b> an intermediate high with a lower intermediate high on each side.</li>
+</ul>
+<p>Lows follow the same rules upside down.</p>
+<h4>Step by step</h4>
+<ol>
+<li>Pick one timeframe, for example 1 hour.</li>
+<li>Mark every short-term high and low with a small dot.</li>
+<li>Look at the dots only. Mark the intermediate ones with a bigger dot.</li>
+<li>Repeat on the intermediate dots to find the long-term swings.</li>
+</ol>
+<h4>Example</h4>
+<p>Three short-term highs on GBPUSD at 1.2650, 1.2690 and 1.2660. The middle one, 1.2690, has a lower STH on both sides, so it is an intermediate high. That is a level worth watching; the other two are minor.</p>
+<h4>How to use it</h4>
+<p>Intermediate and long-term swings are your key levels: they define the trend, they hold the most stops, and they are the swings a break of structure must clear.</p>
+<h4>Watch out</h4>
+<ul>
+<li>Inside bars (a candle fully inside the previous one) cause confusion. Ignore them when counting.</li>
+<li>Do not mix timeframes while marking. A 5-minute swing is not a 1-hour swing.</li>
+<li>Teachers use slightly different rules. Choose these or another set, write it down, and stay consistent.</li>
+</ul>
+<h4>Practice</h4>
+<p>Mark 50 candles of any pair on the 1-hour chart. Count your short-term, intermediate and long-term swings. You should have roughly three times fewer at each level up.</p>
+`;
+
+MY_CONTENT["l2-03"] = `
+<h4>The idea in one line</h4>
+<p>A trend on the daily chart is made of smaller trends on the 1-hour chart, which are made of even smaller ones on the 5-minute chart. Same shapes, different sizes.</p>
+<h4>Why it matters</h4>
+<p>It lets you split the job. The higher timeframe tells you direction; the lower timeframe tells you when. You get the safety of the big picture with the tight stop of the small one.</p>
+<h4>A simple top-down stack</h4>
+<p>Keep each timeframe about 4 to 6 times smaller than the one above it:</p>
+<ul>
+<li>Swing trader: Daily for bias, 4-hour for zones, 1-hour for entry.</li>
+<li>Day trader: 4-hour for bias, 1-hour or 15-minute for zones, 5-minute for entry.</li>
+</ul>
+<h4>Example</h4>
+<ol>
+<li>Daily EURUSD makes higher highs and higher lows: bias is bullish.</li>
+<li>On the 1-hour chart, price pulls back into a daily discount zone. That pullback is a small downtrend.</li>
+<li>On the 5-minute chart, that small downtrend breaks to the upside. The pullback is over; the daily trend is resuming. That is the entry.</li>
+</ol>
+<h4>Watch out</h4>
+<ul>
+<li>Timeframe shopping: flicking through charts until one agrees with what you want is not analysis. Fix your three timeframes in your plan.</li>
+<li>When timeframes disagree, the higher one wins. A lower-timeframe signal against the daily trend is a lower-quality trade.</li>
+</ul>
+<h4>Practice</h4>
+<p>Pick one pair. Write your three timeframes in your journal. For one week, write the bias from the top timeframe every morning before looking at the lower ones.</p>
+`;
+
+MY_CONTENT["l2-04"] = `
+<h4>The idea in one line</h4>
+<p>A break of structure (BOS) is price closing beyond the last important swing in the direction of the trend. It says the trend is still alive.</p>
+<h4>Which swing counts</h4>
+<p>In an uptrend, the swing that matters is the last intermediate high, the one before the most recent pullback. Breaking a tiny short-term high inside a pullback is not a BOS.</p>
+<h4>Wick or close?</h4>
+<p>Decide this once and write it in your plan. A candle body closing beyond the swing is the stricter rule and filters out many sweeps. A wick through the high that closes back below is more likely a liquidity grab (see Liquidity 2).</p>
+<h4>Step by step</h4>
+<ol>
+<li>Mark the trend's intermediate swings.</li>
+<li>Wait for a candle to close beyond the last intermediate high (uptrend) or low (downtrend).</li>
+<li>Label it BOS and draw a line from the broken swing.</li>
+<li>Do not buy the breakout candle. Find the zone the move came from and wait for price to pull back to it.</li>
+</ol>
+<h4>Example</h4>
+<p>USDJPY's last intermediate high is 151.20. A 1-hour candle closes at 151.45. That is a BOS. The move started from a zone at 150.60 to 150.75. The plan is a pullback into that zone, not a chase at 151.45.</p>
+<h4>Watch out</h4>
+<ul>
+<li>Chasing the BOS candle gives a wide stop and poor risk to reward.</li>
+<li>Many BOS appear on small timeframes against the bigger trend. Check the higher timeframe first.</li>
+</ul>
+<h4>Practice</h4>
+<p>Go back 3 months on a 4-hour chart. Mark every BOS by your rule. Count how often price pulled back at least 50% of the move before continuing.</p>
+`;
+
+MY_CONTENT["l2-05"] = `
+<h4>The idea in one line</h4>
+<p>A change of character (CHoCH) is the first break against the trend. It is a warning that the trend might be ending, not proof that it has.</p>
+<h4>Which level counts</h4>
+<p>In an uptrend, watch the higher low that started the move which made the last BOS. Many call it the protected low. While it holds, the uptrend holds. A close below it is a CHoCH.</p>
+<p>In a downtrend, it is the mirror: a close above the lower high that started the last BOS move.</p>
+<h4>Step by step</h4>
+<ol>
+<li>Find the last BOS in the trend.</li>
+<li>Mark the swing that move started from: that is the protected level.</li>
+<li>If a candle closes beyond it, label CHoCH.</li>
+<li>Wait for confirmation before trading the new direction: a pullback that fails at a zone, then a BOS in the new direction.</li>
+</ol>
+<h4>Example</h4>
+<p>Gold is in an uptrend. The last BOS move started from a higher low at 2,330. Price closes at 2,322 on the 1-hour chart: CHoCH. Price then pulls back to 2,335, fails, and breaks below 2,318. That second break confirms the shift.</p>
+<h4>How it fits with the higher timeframe</h4>
+<p>A CHoCH on the 5-minute chart, inside a daily uptrend, is usually just the end of a pullback. Used that way, a lower-timeframe CHoCH back in the direction of the higher trend is one of the cleanest entry triggers.</p>
+<h4>Watch out</h4>
+<ul>
+<li>Many CHoCHs fail and the old trend resumes. Treat the first one as a yellow light.</li>
+<li>Do not flip your bias on every small break. Match the timeframe of the CHoCH to the timeframe of your bias.</li>
+</ul>
+<h4>Practice</h4>
+<p>Find 20 CHoCHs on a 1-hour chart. Record how many led to a real trend change and how many failed. That number is your base rate.</p>
+`;
+
+MY_CONTENT["l2-06"] = `
+<h4>The idea in one line</h4>
+<p>Inducement is the easy-looking setup that appears before the real one. Early traders enter there, put stops just beyond it, and become the liquidity price takes on its way to the real zone.</p>
+<h4>What it looks like</h4>
+<p>After a bullish BOS, price pulls back. On the way down it forms a small short-term low. That low looks like support, so traders buy it, with stops just underneath. Price then breaks that minor low, takes those stops, and reaches the real zone below, where the trend resumes.</p>
+<h4>Step by step</h4>
+<ol>
+<li>After a BOS, mark your real zone: where the move started (order block or gap) in discount.</li>
+<li>Mark any minor lows that form between current price and your zone. These are inducement.</li>
+<li>Do not enter at the inducement. Wait for it to be taken.</li>
+<li>Once price reaches your zone, look for your entry trigger (for example a lower-timeframe CHoCH back up).</li>
+</ol>
+<h4>Example</h4>
+<p>EURUSD breaks up to 1.0920. The real zone is 1.0855 to 1.0865. During the pullback a minor low forms at 1.0885 and bounces. Many buy it. Price later drops to 1.0860, sweeps the 1.0885 stops on the way, then rallies to new highs.</p>
+<h4>Watch out</h4>
+<ul>
+<li>Not every minor low is a trap. If there is no clear higher-timeframe zone below it, there is nothing to be induced toward.</li>
+<li>Sometimes price never reaches your zone. Missing a trade is fine; it is cheaper than a bad entry.</li>
+</ul>
+<h4>Practice</h4>
+<p>On 10 past BOS moves, mark the first minor low of the pullback. Count how often it was taken before the trend resumed.</p>
+`;
+
+MY_CONTENT["l2-07"] = `
+<h4>The idea in one line</h4>
+<p>Liquidity is where resting orders sit. Price is drawn toward these pools, so they make good targets and warn you where not to place your stop.</p>
+<h4>Two sides</h4>
+<ul>
+<li><b>Buy-side liquidity</b> sits above highs: stops from short trades and buy-stop breakout entries.</li>
+<li><b>Sell-side liquidity</b> sits below lows: stops from long trades and sell-stop breakout entries.</li>
+</ul>
+<h4>Where to look, from strongest to weakest</h4>
+<ol>
+<li>Equal highs or equal lows (two or more touches at almost the same price).</li>
+<li>Previous week high and low.</li>
+<li>Previous day high and low.</li>
+<li>Session highs and lows, especially the Asian range.</li>
+<li>Trendline touches (stops sit just beyond the line).</li>
+<li>Round numbers such as 1.1000 or 150.00.</li>
+</ol>
+<h4>Draw on liquidity</h4>
+<p>Ask one question each day: "Which pool is price most likely to reach next?" In a bullish bias, the target is usually buy-side liquidity above, such as the previous day's high. That becomes your take profit.</p>
+<h4>Example</h4>
+<p>GBPUSD has equal highs at 1.2745 and 1.2746, and yesterday's high is 1.2760. Bias is bullish. A long from a zone at 1.2700 targets 1.2745 first, with 1.2760 as the second target.</p>
+<h4>Watch out</h4>
+<ul>
+<li>The more obvious a level, the more crowded it is. Never park your stop right on it.</li>
+<li>Liquidity tells you where price may go, not when. Combine it with structure and timing.</li>
+</ul>
+<h4>Practice</h4>
+<p>Every morning for one week, mark the six level types above on one pair. At day end, note which pool was hit first.</p>
+`;
+
+MY_CONTENT["l2-08"] = `
+<h4>The idea in one line</h4>
+<p>A sweep is price poking through a liquidity level, taking the orders, and closing back inside. It is a rejection. A breakout is price closing beyond and staying there. It is an acceptance.</p>
+<h4>Sweep or breakout?</h4>
+<ul>
+<li><b>Sweep:</b> wick through the level, candle closes back inside, follow-through goes the other way.</li>
+<li><b>Breakout:</b> body closes beyond, the next candles hold beyond, the old level often becomes support or resistance.</li>
+</ul>
+<h4>Step by step (sweep of a low, for a long)</h4>
+<ol>
+<li>Mark a sell-side level, for example yesterday's low.</li>
+<li>Wait for price to trade below it.</li>
+<li>Wait for a candle to close back above the level on your setup timeframe.</li>
+<li>Drop to a lower timeframe and wait for a CHoCH upward.</li>
+<li>Enter on the pullback after the CHoCH. Stop goes a few pips below the sweep's lowest wick.</li>
+<li>Target the nearest buy-side liquidity above.</li>
+</ol>
+<h4>Example with numbers</h4>
+<p>EURUSD yesterday's low is 1.0840. Price drops to 1.0828 and the 15-minute candle closes at 1.0846. A 1-minute CHoCH forms; entry is 1.0843 on the pullback, stop 1.0825 (18 pips), target yesterday's high at 1.0900 (57 pips). That is about 3.2R.</p>
+<p>With a $10,000 account risking 1%: $100 ÷ (18 pips × $10 per lot) = 0.55 lots.</p>
+<h4>Watch out</h4>
+<ul>
+<li>Entering on the wick, before the close back inside, turns many breakouts into losses.</li>
+<li>Sweeps against a strong higher-timeframe trend fail more often. Trade sweeps that agree with your bias.</li>
+</ul>
+<h4>Practice</h4>
+<p>Find 30 times price traded through a previous day high or low. Label each as sweep or breakout using the close rule. Record what happened in the next 4 hours.</p>
+`;
+
+MY_CONTENT["l2-09"] = `
+<h4>The idea in one line</h4>
+<p>A fair value gap (FVG) is a gap left by a fast, one-sided move. Price often comes back to it, which makes it a candidate zone for entries.</p>
+<h4>How to spot one</h4>
+<p>Look at three candles in a row:</p>
+<ul>
+<li><b>Bullish FVG:</b> the low of candle 3 is above the high of candle 1. The gap runs from candle 1's high up to candle 3's low.</li>
+<li><b>Bearish FVG:</b> the high of candle 3 is below the low of candle 1. The gap runs from candle 3's high up to candle 1's low.</li>
+</ul>
+<p>Candle 2 is the big, fast candle that left the gap. The 50% level of the gap is often called the consequent encroachment, a common reaction point.</p>
+<h4>Example</h4>
+<p>On USDJPY 15-minute: candle 1 high 150.20, candle 2 runs from 150.15 to 150.70, candle 3 low 150.45. The bullish FVG is 150.20 to 150.45, with 50% at 150.325.</p>
+<h4>How to use it</h4>
+<ol>
+<li>Only use gaps created by a move that also broke structure. A gap alone is not a reason.</li>
+<li>Prefer gaps that sit in discount (for longs) or premium (for shorts).</li>
+<li>Wait for price to return into the gap. Enter on a reaction or a lower-timeframe CHoCH.</li>
+<li>Stop goes beyond the far edge of the gap, or beyond the swing that formed it.</li>
+</ol>
+<h4>Watch out</h4>
+<ul>
+<li>Gaps fill often, not always. Strong trends can leave gaps open for a long time.</li>
+<li>Small gaps inside a sideways range mean very little.</li>
+<li>If price closes fully through the gap, it has failed. Do not keep defending it.</li>
+</ul>
+<h4>Practice</h4>
+<p>Mark every FVG that followed a BOS on a 1-hour chart for one month. Record what share were revisited, and of those, what share produced at least a 2R move.</p>
+`;
+</script>
+<script>
+(function(){
+var PRE=['l1','l2','l3','l4','m'],LV={l1:'Level 1 · Basics',l2:'Level 2 · Intermediate',l3:'Level 3 · Advanced',l4:'Level 4 · Extreme',m:'Trader Mindset'};
+var all=[],byId={};
+document.querySelectorAll('.tg').forEach(function(g,gi){var p=PRE[gi];g.querySelectorAll('.tb').forEach(function(a,i){
+ var id=p+'-'+String(i+1).padStart(2,'0');a.dataset.id=id;a.tabIndex=0;a.setAttribute('role','button');
+ var ps=[].map.call(a.querySelectorAll('p'),function(x){return x.outerHTML});
+ var o={id:id,p:p,title:a.querySelector('h3').textContent,sum:ps.join(''),color:a.style.getPropertyValue('--c'),el:a};
+ all.push(o);byId[id]=o;o.idx=all.length-1;
+ a.addEventListener('click',function(){open(id)});a.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(id)}});});});
+var M=document.getElementById('tm'),last=null;
+function sib(o,d){var n=all[o.idx+d];return n&&n.p===o.p?n:null}
+function open(id,noHash){var o=byId[id];if(!o)return;last=o;
+ document.getElementById('tpb').style.setProperty('--c',o.color||'var(--gold)');
+ document.getElementById('tl').textContent=LV[o.p]+' · '+id;document.getElementById('tt').textContent=o.title;
+ document.getElementById('ts').innerHTML=o.sum;
+ var h='',b=MY_CONTENT[id],v=MY_VIDEO[id];
+ if(v)h+='<iframe src="https://www.youtube-nocookie.com/embed/'+v+'" allowfullscreen loading="lazy"></iframe>';
+ if(b)h+=b;if(!h)h='<div class="empty">Full lesson coming soon.</div>';
+ document.getElementById('tc').innerHTML=h;
+ var pv=sib(o,-1),nx=sib(o,1),bp=document.getElementById('tprev'),bn=document.getElementById('tnext');
+ bp.disabled=!pv;bn.disabled=!nx;bp.onclick=function(){pv&&open(pv.id)};bn.onclick=function(){nx&&open(nx.id)};
+ M.classList.add('on');document.body.classList.add('lock');M.scrollTop=0;
+ if(!noHash){try{history.replaceState(null,'','#'+id)}catch(e){location.hash=id}}}
+function close(){M.classList.remove('on');document.body.classList.remove('lock');try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}if(last)last.el.focus({preventScroll:true})}
+document.getElementById('tx').onclick=close;M.addEventListener('click',function(e){if(e.target===M)close()});
+document.addEventListener('keydown',function(e){if(!M.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight'){document.getElementById('tnext').click()}if(e.key==='ArrowLeft'){document.getElementById('tprev').click()}});
+function fromHash(){var h=location.hash.slice(1);if(byId[h])open(h,true)}
+window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
+</body></html>
